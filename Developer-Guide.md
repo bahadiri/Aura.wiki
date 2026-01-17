@@ -42,7 +42,7 @@ sequenceDiagram
 ```
 
 ### The Flow
-1.  **User Request**: User chats with the Brainstorm AIR: *"What's the weather in London?"*
+1.  **User Request**: User chats via the **Chat Interface**: *"What's the weather in London?"*
 2.  **HU Emission**: The Chat logic processes this and emits a Holographic Update (HU) to the Flux.
     ```typescript
     flux.dispatch({
