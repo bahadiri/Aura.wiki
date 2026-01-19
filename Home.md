@@ -1,5 +1,6 @@
 
 
+# 🌌 Aura System Overview
 
 Aura is a UX framework designed for the **Gen AI age**, built on the **UI Retrieval Philosophy**. 
 
