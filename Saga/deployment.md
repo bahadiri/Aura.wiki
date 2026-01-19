@@ -16,7 +16,7 @@ Saga uses a **GitOps-driven** deployment strategy powered by **GitHub Actions**.
 Feature development happens on the `main` branch. Changes are pushed to `main` continuously. This branch serves as the "Staging" environment equivalent for local testing.
 
 ### 2. Production Release (`prod`)
-To release to production, code is merged from `main` into the dedicated `prod` branch. This merge event triggers the [Deploy Saga](file:///.github/workflows/deploy.yml) workflow in GitHub Actions.
+To release to production, code is merged from `main` into the dedicated `prod` branch. This merge event triggers the [Deploy Saga](https://github.com/bahadiri/Aura/blob/prod/.github/workflows/deploy.yml) workflow in GitHub Actions.
 
 ### 3. Verification
 After the pipeline completes, a verification step tracks the deployment via the `/api/health` endpoint to ensure the version and timestamp have updated accordingly.

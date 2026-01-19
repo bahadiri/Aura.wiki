@@ -1,7 +1,6 @@
 
 - **Start Here**
   - [Home](Home)
-  - [Integrating Aura](Integrating-Aura)
   - [System Overview](Home#core-philosophy)
 
 - **Saga (Product)**
