@@ -23,8 +23,8 @@ Aura is built on three pillars:
 
 ## Use Cases
 
--   **Creative Workflows**: The **Chat Interface** can spawn an [[Image AIR|Standard AIRs#image]] to visualize ideas or a [[YouTube Player AIR|Standard AIRs#youtube]] to find references.
--   **Data Analysis**: A [[Query AIR|Standard AIRs#query]] can broadcast a selected dataset via [[Flux]].
+-   **Creative Workflows**: The **Chat Interface** can spawn an [[Image AIR|Atmosphere]] to visualize ideas or a [[YouTube Player AIR|Atmosphere]] to find references.
+-   **Project Management**: A [[Tasks AIR|Atmosphere]] can manage project to-dos.
 -   **Complex Dashboards**: Build mission-control style interfaces where every panel is aware of the others context.
 
 ## 🎬 Saga (Reference Implementation)
