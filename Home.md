@@ -1,7 +1,11 @@
 
 # 🌌 Aura System Overview
 
-Aura is a **spatial, agentic window manager** designed for the gen AI age. It rethinks the traditional desktop interface by replacing static windows with "Agentic Interface Respondents" (AIRs) that live in a shared, reactive environment called **The Space**.
+Aura is a UX framework designed for the **Gen AI age**, built on the **UI Retrieval Philosophy**. 
+
+For real enriched experiences, just chatting is not enough. We need to talk, see visuals, and interact with rich interfaces. While "generative UI" attempts to build these on the fly, it often lacks polish and reliability.
+
+Aura takes a different approach: **Retrieval**. It intelligently retrieves, spawns, and composes pre-built, high-quality **AIRs** (Agentic Interface Respondents) into a shared, reactive environment called **The Space**. It is not trying to replace the traditional desktop, but rather to create a dedicated, immersive space for AI-human collaboration.
 
 ## Core Philosophy
 
