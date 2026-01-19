@@ -1,5 +1,5 @@
 
-# 🌌 Aura System Overview
+
 
 Aura is a UX framework designed for the **Gen AI age**, built on the **UI Retrieval Philosophy**. 
 
@@ -26,13 +26,6 @@ Aura is built on three pillars:
 -   **Creative Workflows**: The **Chat Interface** can spawn an [[Image AIR|Atmosphere]] to visualize ideas or a [[YouTube Player AIR|Atmosphere]] to find references.
 -   **Project Management**: A [[Tasks AIR|Atmosphere]] can manage project to-dos.
 -   **Complex Dashboards**: Build mission-control style interfaces where every panel is aware of the others context.
-
-## 🛠 AuraOps (Tooling)
-
-**AuraOps** is the central nervous system for the workspace. It manages:
-- **Deployment**: Automatic deployments to Cloud Run and Firebase.
-- **Testing**: Local and production validation.
-- **Task Management**: CLI-driven task tracking.
 
 ## 🎬 Saga (Reference Implementation)
 

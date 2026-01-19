@@ -1,4 +1,4 @@
-# Aura Storage Abstraction Architecture
+
 
 ## 1. Overview
 This document outlines the architectural strategy for abstracting the storage layer in the Aura frontend. The goal is to decouple the application from direct dependencies on specific storage providers (like Firebase) to enable seamless switching between providers (e.g., Supabase, AWS, Local Storage) and to facilitate easier testing.

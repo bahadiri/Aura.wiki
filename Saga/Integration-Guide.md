@@ -1,4 +1,4 @@
-# Saga & Aura Integration Architecture
+
 
 This document describes the high-level architecture connectivity between Saga, Aura, and the Atmosphere ecosystem.
 

@@ -1,5 +1,3 @@
-# Internationalization (I18n) Roadmap
-
 ## Overview
 Full support for multi-language (English/Turkish) experience across the entire Aura/Saga ecosystem. The system should dynamically adapt UI, content, and prompts based on the selected language.
 

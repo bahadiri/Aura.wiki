@@ -1,4 +1,4 @@
-# Gibi Project: Master Specification
+
 
 ## Core Objective
 Build a high-fidelity, richly tagged database of the "Gibi" TV series to power a brainstorm/fan dashboard.
