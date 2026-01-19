@@ -5,10 +5,10 @@
 
 - **Saga (Product)**
   - [Saga Home](Saga)
-  - [Integration Guide](Saga/integration)
-  - [Deployment](Saga/deployment)
-  - [Architecture](Saga/architecture/aura_storage_abstraction)
-  - [Specs](Saga/specs/master_spec)
+  - [Integration Guide](integration)
+  - [Deployment](deployment)
+  - [Architecture](aura_storage_abstraction)
+  - [Specs](master_spec)
 
 - **Technical Reference**
   - [Architecture](Architecture)

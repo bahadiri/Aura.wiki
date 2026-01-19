@@ -7,21 +7,21 @@ It demonstrates how to integrate the Aura kernel, manage AIRs, and handle comple
 ## 📚 Documentation Index
 
 ### 🔌 Integration & Setup
-- **[[Integration Guide|Saga/integration]]**  
+- **[[Integration Guide|integration]]**  
   How Saga hooks into the Aura kernel and how the frontend is wired.
 
-- **[[Deployment Guide|Saga/deployment]]**  
+- **[[Deployment Guide|deployment]]**  
   Deep dive into the dual-pipeline deployment strategy (Cloud Run + Firebase).
 
 ### 🏗️ Architecture & Specs
-- **[[Architecture Details|Saga/architecture/aura_storage_abstraction]]**  
+- **[[Architecture Details|aura_storage_abstraction]]**  
   Understanding the storage abstraction and how Saga persists state.
 
-- **[[Master Spec|Saga/specs/master_spec]]**  
+- **[[Master Spec|master_spec]]**  
   The core product specification and feature breakdown.
 
 ### 🌍 Roadmap
-- **[[i18n Roadmap|Saga/i18n_roadmap]]**  
+- **[[i18n Roadmap|i18n_roadmap]]**  
   Plans for internationalization and localization.
 
 ---
