@@ -23,4 +23,12 @@ Aura is built on three pillars:
 -   **Data Analysis**: A [[Query AIR|Standard AIRs#query]] can broadcast a selected dataset via [[Flux]].
 -   **Complex Dashboards**: Build mission-control style interfaces where every panel is aware of the others context.
 
+## 🎬 Saga (Reference Implementation)
+
+Saga is the flagship product built on top of Aura. It demonstrates the full power of the agentic window manager.
+
+- **[Integration Guide](Saga/integration)**: How Saga hooks into the Aura kernel.
+- **[Deployment](Saga/deployment)**: Dual-pipeline strategy for cloud handling.
+- **[Architecture](Saga/architecture/aura_storage_abstraction)**: Deep dive into Saga's storage and logic.
+
 
