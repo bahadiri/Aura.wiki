@@ -4,6 +4,7 @@
   - [System Overview](Home#core-philosophy)
 
 - **Saga (Product)**
+  - [Saga Home](Saga)
   - [Integration Guide](Saga/integration)
   - [Deployment](Saga/deployment)
   - [Architecture](Saga/architecture/aura_storage_abstraction)

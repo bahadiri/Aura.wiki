@@ -31,8 +31,10 @@ Aura is built on three pillars:
 
 Saga is the flagship product built on top of Aura. It demonstrates the full power of the agentic window manager.
 
-- **[Integration Guide](Saga/integration)**: How Saga hooks into the Aura kernel.
-- **[Deployment](Saga/deployment)**: Dual-pipeline strategy for cloud handling.
-- **[Architecture](Saga/architecture/aura_storage_abstraction)**: Deep dive into Saga's storage and logic.
+**👉 [[Visit the Saga Homepage|Saga]]** for full documentation, including:
+
+- **Integration**: How Saga hooks into the Aura kernel.
+- **Deployment**: Dual-pipeline strategy.
+- **Architecture**: Storage and logic deep dives.
 
 
