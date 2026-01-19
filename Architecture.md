@@ -4,7 +4,7 @@
 
 # 🏗️ Aura Architecture
 
-For a high-level view of how Aura integrates with the Saga project and Atmosphere, see [[Saga Integration|Saga/integration]].
+For a high-level view of how Aura integrates with the Saga project and Atmosphere, see [[Saga Integration|Integration-Guide]].
 
 This document details the technical architecture of the Aura system, focusing on the interactions between the Registry, the Context (**"The Space"**), and the individual AIRs.
 
