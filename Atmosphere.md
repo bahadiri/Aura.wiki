@@ -15,6 +15,8 @@ Once we reach our 1000 AIR goal, we will transition to **Stage Two**: The creati
 
 **Ambience** is your local environment's copy or local storage of AIRs. When you download an AIR from the global **Atmosphere**, it is stored in your project's **Ambience**. This allows for offline usage, local customizations, and project-specific resource management.
 
+For details on how to configure AIRs in your Ambience, see [AIR Configuration](AIR-Configuration.md).
+
 ### 🔄 AIR Life Cycle
 
 The journey of an AIR from creation to project integration:
