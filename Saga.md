@@ -1,4 +1,4 @@
-# 🎬 Saga (Reference Implementation)
+
 
 **Saga** is the flagship product built on top of **Aura**. It serves as both a production-grade application and a reference implementation for the Aura window manager.
 

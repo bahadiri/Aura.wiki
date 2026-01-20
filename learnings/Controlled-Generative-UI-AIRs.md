@@ -1,4 +1,4 @@
-# Why AIRs? (Controlled Generative UI)
+
 
 ## Why do we need humans?
 Because tools get endlessly stuck.

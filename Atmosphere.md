@@ -1,4 +1,4 @@
-# 🌍 The Atmosphere
+
 
 **The Atmosphere** is now a **reviewed registry** included in the main repository. It serves as the definitive source for "AIRs" (Aura Integrated Resources), allowing any developer to contribute and extend the system capabilities.
 

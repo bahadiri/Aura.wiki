@@ -2,7 +2,7 @@
 
 
 
-# 🏗️ Aura Architecture
+
 
 For a high-level view of how Aura integrates with the Saga project and Atmosphere, see [[Saga Integration|Integration-Guide]].
 

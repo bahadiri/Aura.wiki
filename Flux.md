@@ -1,4 +1,4 @@
-# ⚡ Flux Architecture
+
 
 **Flux** is the high-speed, holographic signaling protocol that acts as the central nervous system of Aura. It enables instantaneous, bidirectional communication between the **Controller** (System Core) and **AIRs** (Agents), as well as peer-to-peer communication between AIRs.
 

@@ -1,4 +1,4 @@
-# Firebase & Emulator Setup
+
 
 This guide covers the Firebase configuration for Saga, including local development with the Firebase Emulator Suite.
 

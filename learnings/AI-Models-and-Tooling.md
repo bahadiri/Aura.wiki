@@ -1,4 +1,4 @@
-# Tooling & Models Strategy
+
 
 ## The Lineup
 *   **Gemini 3 Flash**: The default driver. Fast.

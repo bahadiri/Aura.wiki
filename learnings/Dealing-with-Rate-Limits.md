@@ -1,4 +1,4 @@
-# Rate Limits: The "Real" Bottleneck
+
 
 ## The Struggle
 Rate limits are the biggest problem once you get a taste of high-velocity coding.

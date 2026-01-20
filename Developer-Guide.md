@@ -1,6 +1,6 @@
 
 
-# 👩‍💻 Developer Guide: Creating AIRs
+
 
 This guide walks you through creating a new Agentic Interface Respondent (AIR) and registering it with the Aura system.
 

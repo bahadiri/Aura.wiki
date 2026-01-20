@@ -1,4 +1,4 @@
-# Creator Philosophy & Motivation
+
 
 ## Creators vs. Motivation
 Writing code is getting easier. Creators are entitled to achieve their ideas before their **motivation dies**.

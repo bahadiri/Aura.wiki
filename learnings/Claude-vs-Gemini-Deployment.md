@@ -1,4 +1,4 @@
-# Claude vs Gemini: The Deployment Wars
+
 
 Why are Claude models (specifically Opus) so much better at deployment tasks than Gemini?
 

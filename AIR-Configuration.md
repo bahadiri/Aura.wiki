@@ -1,4 +1,4 @@
-# AIR Configuration
+
 
 This page documents how AIRs (Atmospheric Intelligence Resources) are configured within Aura projects.
 

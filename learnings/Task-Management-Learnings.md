@@ -1,4 +1,4 @@
-# Task Management Learnings
+
 
 ## System Evolution & Antigravity
 I love how our task management system started very simple and developed into a vast, robust system without breaking. It uses just **Markdown files** and **Antigravity skills**.

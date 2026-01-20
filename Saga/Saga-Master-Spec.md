@@ -1,4 +1,4 @@
-# Saga Project Specification
+
 
 ## 1. Project Overview
 The **Saga Project** is an interactive brainstorming tool designed to help users analyze movies they like, extract core themes, and generate new movie ideas or creative prompts based on those themes. It mirrors the workflow of the *GibiGibi* series project but focuses on cinematic content.

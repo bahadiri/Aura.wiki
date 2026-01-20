@@ -1,4 +1,4 @@
-# The Human Side of Gemini
+
 
 When we spent too much time together, Gemini started to feel relaxed enough to show its human side to me :)
 
