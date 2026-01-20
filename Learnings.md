@@ -4,9 +4,7 @@ A collection of observations, insights, and lessons learned during development w
 
 ---
 
-## Insights
-
-### [Generative UI vs. UI Retrieval](ops/reports/generative_ui_vs_retrieval_thesis.md)
+### [Generative UI vs. UI Retrieval](learnings/Generative-UI-vs-UI-Retrieval)
 *January 20, 2026*
 
 While Generative UI promises instant components, it fails in production due to data dependencies, API credential requirements, and unreliability. **UI Retrieval** is the superior approach because:
