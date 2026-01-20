@@ -20,7 +20,7 @@ The industry debate is not just "Generation vs. Retrieval." It is about **Buildi
 ### 1. The "Atomic" Approach (Generative UI)
 Companies like **assistant-ui** and **Thesys** operate at the *Atomic* level.
 
-![Generative vs Retrieval Comparison](/c:/Users/bahad/workspace/2026/wiki/assets/gen-ui-vs-retrieval.png)
+![Generative vs Retrieval Comparison](./assets/gen-ui-vs-retrieval.png)
 
 *   **Mechanism**: The AI assembles raw HTML tags, buttons, and icons on the fly.
 *   **Pros**: Infinite flexibility. Can create any layout imaginable.
@@ -29,7 +29,7 @@ Companies like **assistant-ui** and **Thesys** operate at the *Atomic* level.
 ### 2. The "Molecular" Approach (UI Retrieval)
 The retrieval model operates at the *Molecular* or *Organism* level.
 
-![UI Retrieval Diagram](/c:/Users/bahad/workspace/2026/wiki/assets/ui-retrieval-diagram.png)
+![UI Retrieval Diagram](./assets/ui-retrieval-diagram.png)
 
 *   **Mechanism**: The AI helps you select fully-formed, complex "Molecules" (e.g., a "CryptoTradingView" component) that come with their own logic, state management, and API connectors.
 *   **Pros**: **Robust**. The "Car" comes pre-assembled by an expert engineer. The AI just drives it.
@@ -51,7 +51,7 @@ Classically, a **User Interface (UI)** is defined by *interaction*, not just pix
 *   **Generative UI (Atomic)**: "Here is a hammer, some wood, and nails. Build a table."
 *   **UI Retrieval (Molecular)**: "Here is a catalog of IKEA tables. Pick one."
 
-![Flatpack vs Catalog Analogy Clean](/c:/Users/bahad/workspace/2026/wiki/assets/flatpack_vs_catalog_clean.png)
+![Flatpack vs Catalog Analogy](./assets/flatpack_vs_catalog_clean.png)
 
 **The Strategy (Apple vs. Android)**: This mirrors the mobile OS war. Walled gardens like **Kira.ai** (Apple) offer polished but closed ecosystems where they own the UI engine. **UI Retrieval** (Android) bets on an open, distributed registry where a global community builds the "molecules." We believe diversity wins—a closed team cannot beat a global community of developers.
 
