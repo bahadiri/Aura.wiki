@@ -7,6 +7,7 @@
   - [Saga Home](Saga)
   - [Integration Guide](Integration-Guide)
   - [Deployment](Deployment-Guide)
+  - [Firebase & Emulator](Firebase-Emulator-Guide)
   - [Architecture](Aura-Storage-Architecture)
   - [Specs](Saga-Master-Spec)
 

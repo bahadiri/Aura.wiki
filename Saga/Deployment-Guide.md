@@ -16,7 +16,7 @@ Saga uses a **GitOps-driven** deployment strategy powered by **GitHub Actions**.
 Feature development happens on the `main` branch. Changes are pushed to `main` continuously. This branch serves as the "Staging" environment equivalent for local testing.
 
 ### 2. Production Release (`prod`)
-To release to production, code is merged from `main` into the dedicated `prod` branch. This merge event triggers the [Deploy Saga](https://github.com/bahadiri/Aura/blob/prod/.github/workflows/deploy.yml) workflow in GitHub Actions.
+To release to production, code is merged from `main` into the dedicated `prod` branch. This merge event triggers the [Deploy Saga](https://github.com/bahadiri/Saga/blob/main/.github/workflows/deploy.yml) workflow in GitHub Actions.
 
 ### 3. Verification
 After the pipeline completes, a verification step tracks the deployment via the `/api/health` endpoint to ensure the version and timestamp have updated accordingly.
@@ -104,6 +104,50 @@ firebase hosting:rollback --site saga-9dd98
 gcloud run services update-traffic saga-backend \
   --to-revisions=<previous-revision>=100 \
   --region=us-central1
+```
+
+## 📊 Monitoring & Dashboards
+
+Direct links to operational dashboards for monitoring and debugging:
+
+| Service | Dashboard Link | Purpose |
+| :--- | :--- | :--- |
+| **GitHub Actions** | [Workflow Runs](https://github.com/bahadiri/Saga/actions) | Check build/deploy status and logs |
+| **Cloud Run** | [Service Metrics](https://console.cloud.google.com/run/detail/us-central1/saga-backend/metrics?project=saga-9dd98) | CPU, Memory, Request Count, Latency |
+| **Cloud Logs** | [Backend Logs](https://console.cloud.google.com/logs/query;query=resource.type%3D%22cloud_run_revision%22%20resource.labels.service_name%3D%22saga-backend%22?project=saga-9dd98) | View app logs, errors, and print statements |
+| **Firebase** | [Hosting Dashboard](https://console.firebase.google.com/project/saga-9dd98/hosting/sites) | Frontend deployment history and domains |
+
+## 🔐 IAM & Workload Identity Setup
+
+GitHub Actions authenticates to GCP using **Workload Identity Federation** (WIF), avoiding static service account keys.
+
+### GCP Console Links
+
+| Resource | Link |
+| :--- | :--- |
+| **Workload Identity Pools** | [View Pools](https://console.cloud.google.com/iam-admin/workload-identity-pools?project=saga-9dd98) |
+| **GitHub Pool** | [View github-pool](https://console.cloud.google.com/iam-admin/workload-identity-pools/pool/github-pool?project=saga-9dd98) |
+| **Service Accounts** | [View Service Accounts](https://console.cloud.google.com/iam-admin/serviceaccounts?project=saga-9dd98) |
+
+### Required GitHub Secrets
+
+| Secret Name | Value |
+| :--- | :--- |
+| `GCP_SERVICE_ACCOUNT` | `github-actions@saga-9dd98.iam.gserviceaccount.com` |
+| `GCP_WORKLOAD_IDENTITY_PROVIDER` | `projects/723636478082/locations/global/workloadIdentityPools/github-pool/providers/github-provider` |
+| `GH_PAT` | Personal Access Token with `repo` scope (for Aura checkout) |
+
+### WIF Provider Setup (CLI)
+
+If recreating the provider, use this command (with attribute condition required by org policy):
+
+```bash
+gcloud iam workload-identity-pools providers create-oidc github-provider \
+  --workload-identity-pool=github-pool \
+  --location=global \
+  --issuer-uri="https://token.actions.githubusercontent.com" \
+  --attribute-mapping="google.subject=assertion.sub,attribute.repository=assertion.repository" \
+  --attribute-condition="attribute.repository=='bahadiri/Saga'"
 ```
 
 ## Compatibility Checks
