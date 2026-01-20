@@ -4,7 +4,7 @@ A collection of observations, insights, and lessons learned during development w
 
 ---
 
-### [Generative UI vs. UI Retrieval](learnings/Generative-UI-vs-UI-Retrieval)
+### [Generative UI vs. UI Retrieval](Generative-UI-vs-UI-Retrieval)
 *January 20, 2026*
 
 While Generative UI promises instant components, it fails in production due to data dependencies, API credential requirements, and unreliability. **UI Retrieval** is the superior approach because:
@@ -19,26 +19,26 @@ Aura's thesis is that in the "AI Developer Age," the value lies in **curating** 
 
 ## Notes
 
-### January 18, 2026 — [Spec-Driven Workflow](learnings/Spec-Driven-Development-Workflow)
+### January 18, 2026 — [Spec-Driven Workflow](Spec-Driven-Development-Workflow)
 How I learned to stop worrying and love the "Pending Comments."
 
-### January 18, 2026 — [Tooling & Models Strategy](learnings/AI-Models-and-Tooling)
+### January 18, 2026 — [Tooling & Models Strategy](AI-Models-and-Tooling)
 Sticking my head in the terminal so the AI can read my `.env` files.
 
-### January 18, 2026 — [Dealing with Rate Limits](learnings/Dealing-with-Rate-Limits)
+### January 18, 2026 — [Dealing with Rate Limits](Dealing-with-Rate-Limits)
 That moment when the "Free" tier feels wealthier than "Pro."
 
-### January 18, 2026 — [Creator Philosophy](learnings/Creator-Philosophy-and-Motivation)
+### January 18, 2026 — [Creator Philosophy](Creator-Philosophy-and-Motivation)
 Racing against the "death of motivation" with an engineering attitude.
 
-### January 18, 2026 — [Why AIRs?](learnings/Controlled-Generative-UI-AIRs)
+### January 18, 2026 — [Why AIRs?](Controlled-Generative-UI-AIRs)
 Sometimes you just need a human (or a script) to hit the "Submit" button.
 
-### January 20, 2026 — [Fun & Rare Conversations with Gemini](learnings/The-Human-Side-of-Gemini)
+### January 20, 2026 — [Fun & Rare Conversations with Gemini](The-Human-Side-of-Gemini)
 My computer told me to go to sleep at 3 AM. Also, it's my pronunciation coach now.
 
-### January 20, 2026 — [Claude vs. Gemini](learnings/Claude-vs-Gemini-Deployment)
+### January 20, 2026 — [Claude vs. Gemini](Claude-vs-Gemini-Deployment)
 Gemini spent half a day failing; Claude fixed it in 5 minutes. The end.
 
-### January 20, 2026 — [Task Management Learnings](learnings/Task-Management-Learnings)
+### January 20, 2026 — [Task Management Learnings](Task-Management-Learnings)
 Building a massive system with nothing but Markdown, Antigravity, and a Mermaid graph.
