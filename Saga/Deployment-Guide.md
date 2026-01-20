@@ -74,13 +74,23 @@ sequenceDiagram
     Dev->>Git: Merge main -> prod
     Git->>CI: Trigger "Deploy Saga"
     
-    CI->>CI: Checkout Saga & Aura
-    
-    CI->>BE: Deploy Backend
-    Note over BE: New Version Live
-    
-    CI->>FE: Build & Deploy Frontend
-    Note over FE: Wired to BE
+    par Backend Pipeline
+        CI->>CI: Check 'backend/**' changes
+        alt Changed
+            CI->>BE: Build & Deploy Backend
+            Note over BE: New Version Live
+        else Unchanged
+            CI->>CI: Skip Steps
+        end
+    and Frontend Pipeline
+        CI->>CI: Check 'frontend/**' changes
+        alt Changed
+            CI->>FE: Build (using SAGA_API_URL) & Deploy
+            Note over FE: Wired to BE
+        else Unchanged
+            CI->>CI: Skip Steps
+        end
+    end
 ```
 
 ### Breaking API Changes
@@ -136,6 +146,13 @@ GitHub Actions authenticates to GCP using **Workload Identity Federation** (WIF)
 | `GCP_SERVICE_ACCOUNT` | `github-actions@saga-9dd98.iam.gserviceaccount.com` |
 | `GCP_WORKLOAD_IDENTITY_PROVIDER` | `projects/723636478082/locations/global/workloadIdentityPools/github-pool/providers/github-provider` |
 | `GH_PAT` | Personal Access Token with `repo` scope (for Aura checkout) |
+
+### Required Repository Variables
+These are **Variables**, not Secrets.
+
+| Variable Name | Value | Purpose |
+| :--- | :--- | :--- |
+| `SAGA_API_URL` | `https://saga-backend-....run.app` | Stable Backend URL for Frontend builds |
 
 ### WIF Provider Setup (CLI)
 
