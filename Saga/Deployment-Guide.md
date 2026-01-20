@@ -21,6 +21,11 @@ To release to production, code is merged from `main` into the dedicated `prod` b
 ### 3. Verification
 After the pipeline completes, a verification step tracks the deployment via the `/api/health` endpoint to ensure the version and timestamp have updated accordingly.
 
+**Key Features:**
+*   **Decoupled & Parallel**: Backend and Frontend builds run independently.
+*   **Smart Filtering**: Steps are skipped if the corresponding code (`backend/` or `frontend/`) hasn't changed.
+*   **Static Configuration**: Frontend builds use a stable Backend URL variable.
+
 ---
 
 ## CLI Automation
