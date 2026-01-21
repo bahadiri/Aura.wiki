@@ -28,7 +28,29 @@ After the pipeline completes, a verification step tracks the deployment via the 
 
 ---
 
-## CLI Automation
+## Aura Integration Strategy
+
+We use a **Dual Resolution Strategy** to handle the `@minnai/aura` dependency, optimizing for both developer experience and production stability.
+
+### 1. Local Development (Speed & HMR)
+*   **Goal**: Instant feedback when editing Aura source code.
+*   **Mechanism**: **Vite Aliasing** (Configured in `vite.config.ts`).
+*   **Behavior**:
+    *   When running `npm run dev`, Vite detects the development environment.
+    *   `@minnai/aura` is aliased directly to the local source: `../../Aura/src`.
+    *   `react` and `react-dom` are aliased to Saga's `node_modules` to prevent "Duplicate React" hook errors.
+*   **Result**: You can edit `Aura` files and see changes immediately in `Saga` without running `npm link` or `npm build`.
+
+### 2. Production Release (Stability)
+*   **Goal**: Reproducible, immutable builds.
+*   **Mechanism**: **Standard NPM Dependency**.
+*   **Behavior**:
+    *   The `prod` build uses the `package.json` dependency: `"@minnai/aura": "^0.1.4"`.
+    *   Vite aliases are **disabled**.
+    *   The compiler uses the installed package from `node_modules`.
+*   **Result**: The deployed application uses the exact version published to NPM, ensuring no accidental local changes leak into production.
+
+---
 
 We use the `ops` CLI to manage this workflow safely.
 

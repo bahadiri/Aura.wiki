@@ -85,3 +85,17 @@ Individual modules that run inside Aura.
 The separate backend service.
 -   **Centralized LLM Handling**: To optimize performance and cost, all LLM interactions are routed through the backend.
 -   **LiteLLM**: Used to standardize calls to the OpenAI format, abstracting away specific provider differences.
+
+## Development & Integration Strategy
+
+To allow seamless development of both Saga and Aura simultaneously without breaking production builds, we use a **Dual Resolution Strategy**:
+
+1.  **Local Development (`npm run dev`)**:
+    *   Saga's build tool (Vite) is configured to **alias** `@minnai/aura` directly to the local `../../Aura/src` folder.
+    *   This provides **Hot Module Replacement (HMR)**: changes in Aura are instantly reflected in Saga.
+    *   We force `react` and `react-dom` to resolve to Saga's `node_modules` to prevent "Duplicate React" errors.
+
+2.  **Production / CI (`npm run build`)**:
+    *   Saga relies on the standard **NPM package** (`@minnai/aura`) defined in `package.json`.
+    *   This ensures that production builds are stable, reproducible, and do not rely on local file paths.
+    *   Aura updates must be **published** (or installed) to be seen in the production build.
