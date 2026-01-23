@@ -13,7 +13,7 @@ Before you begin, ensure you have the following installed:
 Open your terminal and use our interactive CLI to scaffold your workspace:
 
 ```bash
-npx create-aura-app@latest my-aura-app
+npx @minnai/create-aura-app@latest my-aura-app
 ```
 
 ### Configuration Options
