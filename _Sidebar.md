@@ -28,6 +28,8 @@
   - [Developer Guide](Developer-Guide)
   - [Creating AIRs](Developer-Guide#step-1-create-the-component)
 
-- **Notes & Insights**
-  - [Notes & Insights](Learnings)
-  - [Workflow & Tooling](Workflow-and-Tooling-Learnings)
+- **Insights**
+  - [🧠 All Learnings](Learnings)
+  - [🏗️ Spec-Driven Dev 2026](Spec-Driven-Development)
+  - [📝 Observations](Learnings#-observations-short-form-insights)
+  - [🧪 Workflow Experience](Workflow-and-Tooling-Learnings)
